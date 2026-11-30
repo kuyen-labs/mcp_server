@@ -41,8 +41,8 @@
     "format": "prettier --write 'src/**/*.ts' '*.json' 'eslint.config.js' --config ./.prettierrc"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.29.0",
-    "axios": "^1.17.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "axios": "^1.21.1",
     "dotenv": "^16.4.7",
     "open": "^10.1.0",
     "zod": "^3.24.0"
